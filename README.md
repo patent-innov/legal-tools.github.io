@@ -2,4 +2,4 @@
 
 # Free Tools
 
-[Patent File Wrapper Viewer](https://pfw.tools.legaleze.io)
+[Patent File Wrapper Viewer](https://pfw.legaleze.io)
